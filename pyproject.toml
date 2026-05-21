@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "rag-doctor"
+version = "0.1.0"
+description = "Catches RAG retrieval failure before the LLM generates a confident wrong answer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["groq"]
+
+[project.urls]
+Repository = "https://github.com/yourname/rag-doctor"
